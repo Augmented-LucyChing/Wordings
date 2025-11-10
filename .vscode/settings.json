@@ -1,0 +1,19 @@
+{
+  "workbench.colorTheme": "Default Dark Modern",
+  "workbench.productIconTheme": "fluent-icons",
+  "window.titleBarStyle": "native",
+  "window.zoomLevel": 1,
+  "editor.fontFamily": "Cascadia Code, Consolas, 'Segoe UI', sans-serif",
+  "editor.fontSize": 14,
+  "editor.minimap.enabled": false,
+  "editor.glyphMargin": false,
+  "editor.lineNumbers": "off",
+  "editor.renderWhitespace": "none",
+  "editor.wordWrap": "on",
+  "breadcrumbs.enabled": false,
+  "workbench.activityBar.location": "top",
+  "workbench.statusBar.visible": true,
+  "workbench.startupEditor": "welcomePageInEmptyWorkbench",
+  "explorer.compactFolders": false,
+  "workbench.layoutControl.enabled": true
+}
